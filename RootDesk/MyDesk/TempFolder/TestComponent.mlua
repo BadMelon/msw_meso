@@ -1,0 +1,6 @@
+@Component
+script TestComponent extends Component
+	property any NewValue = nil
+	property any NewValue2 = nil
+	
+end

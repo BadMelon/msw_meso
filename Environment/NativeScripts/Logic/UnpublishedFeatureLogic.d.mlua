@@ -1,0 +1,82 @@
+---@sealed
+---@description "This is the superclass of all logic. Provides basic functions of logic."
+@Logic
+script UnpublishedFeatureLogic extends Logic
+
+	---@sealed
+	@ExecSpace("ClientOnly")
+	method void ChangeCameraZoomTypeToRR() end
+
+	---@sealed
+	@ExecSpace("ClientOnly")
+	method DynamicEntryLoadResult CreateDynamicUIGroupAndWait(string entityGroupId) end
+
+	---@sealed
+	@ExecSpace("ClientOnly")
+	method DynamicEntryLoadResult CreateDynamicUIGroupAndWait(string entityGroupId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table LeaderBoard_CreateLeaderBoardAndWait(string name, int32 scoringStrategy, string ratingStrategy, int32 rankingStrategy, Dictionary<string, any> resetInfo = nil) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32 LeaderBoard_DeleteLeaderBoardAndWait(string leaderBoardId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32 LeaderBoard_DeleteScoreInfoAndWait(string leaderBoardId, string userId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table LeaderBoard_GetLeaderBoardInfoAndWait(string leaderBoardId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table LeaderBoard_GetLeaderBoardInfosAndWait() end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table LeaderBoard_GetRankInfoAndWait(string leaderBoardId, string seasonId, string userId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table LeaderBoard_GetRankInfosAndWait(string leaderBoardId, string seasonId, int32 startRank, int32 count) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table LeaderBoard_GetScoreInfoAndWait(string leaderBoardId, string seasonId, string userId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table LeaderBoard_GetSeasonInfoAndWait(string leaderBoardId, string seasonId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table LeaderBoard_GetSeasonInfosAndWait(string leaderBoardId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32 LeaderBoard_SetScoreAndWait(string leaderBoardId, string userId, int32 score, string extras) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32 MatchMaking_CancelMatchingAndWait(string userId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table MatchMaking_GetMatchUserInfosAndWait(string userId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32 MatchMaking_Move(string userId) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32 MatchMaking_RequestMatchingAndWait(string leaderBoardId, string queueName, string userId, string extras, func<table> matchedCallback) end
+
+	---@sealed
+	@ExecSpace("ServerOnly")
+	method int32, table MatchMaking_UpdateMatchResultAndWait(string leaderBoardId, string homeUserId, string awayUserId, string wonUserId) end
+
+end
